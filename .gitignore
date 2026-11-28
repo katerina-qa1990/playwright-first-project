@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+
+# IDE
+.idea/
+
+# Environment variables
+.env
+.env.*
